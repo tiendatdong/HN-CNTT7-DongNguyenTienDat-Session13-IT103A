@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: none;
+        height: 100vh;
+        margin: 0;
+      }
+      .img1 {
+        display: inline-block;
+      }
+      .img1 img {
+        width: 100%;
+        height: 200px;
+        position: relative;
+        display: block;
+        border: 1px solid #ccc;
+      }
+      .header1 {
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        padding: 20px;
+      }
+      .img1 button {
+        color: white;
+        background-color: rgb(79, 79, 236);
+        position: absolute;
+        top: 215px;
+        left: 390px;
+        border-radius: 7px;
+        height: 28px;
+        border: none;
+      }
+      .content1 button {
+        color: blue;
+        border-radius: 5px;
+        border: none;
+      }
+      .body1 span {
+        font-weight: 700;
+        font-size: 20px;
+      }
+      .range1 {
+        display: flex;
+        gap: 85px;
+        align-items: center;
+      }
+      .range1 span {
+        font-weight: 600;
+      }
+      .range1 p {
+        color: blue;
+        font-weight: 700;
+      }
+      .nfoot1 {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+      }
+      .allrange1 {
+        border-radius: 10px;
+        background-color: #f8f8f8;
+        padding: 0 10px;
+      }
+      .footer1 {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .footer1 button {
+        background-color: rgb(90, 90, 243);
+        color: white;
+        height: 35px;
+        width: 140px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .img2 {
+        display: inline-block;
+      }
+      .img2 img {
+        width: 280px;
+        height: 200px;
+        position: relative;
+        display: block;
+        border: 1px solid #ccc;
+      }
+      .header2 {
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        padding: 20px;
+      }
+      .img2 button {
+        color: white;
+        background-color: green;
+        position: absolute;
+        top: 215px;
+        left: 735px;
+        border-radius: 7px;
+        height: 28px;
+        border: none;
+      }
+      .content2 button {
+        color: blue;
+        border-radius: 5px;
+        border: none;
+      }
+      .body2 span {
+        font-weight: 700;
+        font-size: 20px;
+      }
+      .range2 {
+        display: flex;
+        gap: 85px;
+        align-items: center;
+      }
+      .range2 span {
+        font-weight: 600;
+      }
+      .range2 p {
+        color: blue;
+        font-weight: 700;
+      }
+      .nfoot2 {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+      }
+      .allrange2 {
+        border-radius: 10px;
+        background-color: #f8f8f8;
+        padding: 0 10px;
+      }
+      .footer2 {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .footer2 button {
+        background-color: white;
+        color: rgb(115, 115, 227);
+        height: 35px;
+        width: 140px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .img3 {
+        display: inline-block;
+      }
+      .img3 img {
+        width: 280px;
+        height: 200px;
+        position: relative;
+        display: block;
+        border: 1px solid #ccc;
+      }
+      .header3 {
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        padding: 20px;
+      }
+      .img3 button {
+        color: white;
+        background-color: orange;
+        position: absolute;
+        top: 215px;
+        left: 1060px;
+        border-radius: 7px;
+        height: 28px;
+        border: none;
+      }
+      .content3 button {
+        color: blue;
+        border-radius: 5px;
+        border: none;
+      }
+      .body3 span {
+        font-weight: 700;
+        font-size: 20px;
+      }
+      .range3 {
+        display: flex;
+        gap: 5px;
+        align-items: center;
+      }
+      .range3 span {
+        font-weight: 600;
+      }
+      .range3 p {
+        color: blue;
+        font-weight: 700;
+      }
+      .nfoot3 {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+      }
+      .allrange3 {
+        border-radius: 10px;
+        background-color: #f8f8f8;
+        padding: 0 10px;
+      }
+      .footer3 {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .footer3 button {
+        background-color: rgb(125, 125, 237);
+        color: white;
+        border: none;
+        height: 35px;
+        width: 140px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .allkhoahoc {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="allkhoahoc">
+      <div class="header1">
+        <div class="img1">
+          <img src="./study.jpg" alt="" />
+          <button class="study">Đang học</button>
+        </div>
+        <br />
+        <div class="content1">
+          <button class="dgin1">Thiết kế</button>
+        </div>
+        <br />
+        <div class="body1">
+          <span>UI/UX Design Chuyên Nghiệp</span>
+          <p>Giảng viên: Trần Thị B</p>
+        </div>
+        <div class="allrange1">
+          <div class="range1">
+            <span>Tiến độ học tập</span>
+            <p>20%</p>
+          </div>
+          <div class="thanh1">
+            <input type="range" />
+          </div>
+          <div class="nfoot1">
+            <span>7/35 bài học</span>
+            <p>28 giờ còn lại</p>
+          </div>
+          <br />
+        </div>
+        <div class="footer1">
+          <button>Tiếp tục học</button>
+          <p>📊</p>
+          <p>📃</p>
+        </div>
+      </div>
+      <div class="header2">
+        <div class="img2">
+          <img src="./study2.jpg" alt="" />
+          <button class="study2">Hoàn thành</button>
+        </div>
+        <br />
+        <div class="content2">
+          <button class="dgin2">Marketing</button>
+        </div>
+        <br />
+        <div class="body2">
+          <span>Digital Marketing Toàn Diện</span>
+          <p>Giảng viên: Lê Văn C</p>
+        </div>
+        <div class="allrange2">
+          <div class="range2">
+            <span>Hoàn thành</span>
+            <p>100%</p>
+          </div>
+          <div class="thanh2">
+            <input type="range" />
+          </div>
+          <div class="nfoot2">
+            <span>7/35 bài học</span>
+            <p>28 giờ còn lại</p>
+          </div>
+          <br />
+        </div>
+        <div class="footer2">
+          <button>Xem lại</button>
+          <p>📥</p>
+          <p>⭐</p>
+        </div>
+      </div>
+      <div class="header3">
+        <div class="img3">
+          <img src="./study3.jpg" alt="" />
+          <button class="study3">Đã lưu</button>
+        </div>
+        <br />
+        <div class="content3">
+          <button class="dgin3">AL & Data</button>
+        </div>
+        <br />
+        <div class="body3">
+          <span>Machine Learning Cơ Bản</span>
+          <p>Giảng viên: Phạm Thị D</p>
+        </div>
+        <div class="allrange3">
+          <div class="range3">
+            <span>⏱️ 50 giờ</span>
+            <p>📊 Trung cấp</p>
+            <p>⭐ 4.9(756)</p>
+          </div>
+          <div class="nfoot3">
+            <span>2,799,000đ</span>
+            <p style="text-decoration: line-through">3,999,000đ</p>
+          </div>
+          <br />
+        </div>
+        <div class="footer3">
+          <button>Đăng ký ngay</button>
+          <p>🗳️</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

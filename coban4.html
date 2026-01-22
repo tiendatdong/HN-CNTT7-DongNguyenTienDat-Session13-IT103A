@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @media screen and (max-width: 1280px) {
+        body {
+          background-color: brown;
+        }
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        height: 100vh;
+      }
+      .signup,
+      .inform {
+        max-width: 280px;
+        margin: auto;
+        width: 100%;
+      }
+      .signup {
+        font-size: 30px;
+        font-weight: 700;
+      }
+      .header {
+        text-align: center;
+      }
+      .signup p {
+        color: #fff;
+      }
+      .son-form input {
+        width: 280px;
+        border-radius: 5px;
+        height: 28px;
+      }
+      .miss {
+        display: flex;
+        gap: 30px;
+      }
+      .sign button {
+        border: none;
+        width: 290px;
+        display: flex;
+        justify-content: center;
+        height: 28px;
+        color: white;
+        background-color: blue;
+        border-radius: 5px;
+        align-items: center;
+        opacity: 60%;
+        cursor: pointer;
+      }
+      .footer {
+        display: flex;
+        justify-content: center;
+      }
+      .footer button {
+        border: none;
+        background-color: white;
+        color: blue;
+        opacity: 80%;
+        cursor: pointer;
+      }
+      .header p {
+        color: gray;
+      }
+      .container {
+        border: 10px solid rgb(252, 252, 252);
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="signup">Đăng nhập</div>
+        <p>Đăng nhập để sử dụng hệ thống e-learning</p>
+      </div>
+      <br />
+      <form>
+        <div class="inform">
+          <div class="son-form">
+            <label class="email">Email</label>
+            <input type="email" placeholder="Nhập địa chỉ email" />
+          </div>
+          <br />
+          <div class="son-form">
+            <label class="password">Mật khẩu</label>
+            <input type="password" placeholder="Nhập mật khẩu" />
+          </div>
+        </div>
+        <div class="miss">
+          <p><input type="checkbox" /> Ghi nhớ đăng nhập</p>
+          <p style="color: blue">Quên mật khẩu?</p>
+        </div>
+        <div class="sign">
+          <button>Đăng nhập</button>
+        </div>
+        <br />
+        <div class="footer">
+          <span
+            >Chưa có tài khoản?
+            <button style="color: blue">Đăng ký ngay</button></span
+          >
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

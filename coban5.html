@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Header & Banner</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 16px;
+      }
+      .header {
+        background: #fff;
+        border-bottom: 1px solid #eee;
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 64px;
+      }
+
+      .logo {
+        font-size: 22px;
+        color: #5a5af3;
+      }
+
+      .logo span {
+        color: #e74c3c;
+      }
+
+      .nav {
+        display: flex;
+        gap: 24px;
+      }
+
+      .nav a {
+        text-decoration: none;
+        color: #333;
+        font-size: 15px;
+      }
+
+      .nav a.active {
+        color: #5a5af3;
+        background: #eef0ff;
+        padding: 6px 12px;
+        border-radius: 6px;
+      }
+
+      .user {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .user img {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+      }
+
+      .menu-toggle {
+        display: none;
+        font-size: 24px;
+        cursor: pointer;
+      }
+      .banner {
+        background: linear-gradient(180deg, #6c6cf5, #5a5af3);
+        color: #fff;
+        text-align: center;
+        padding: 64px 16px;
+      }
+
+      .banner h1 {
+        font-size: 32px;
+        margin-bottom: 12px;
+      }
+
+      .banner p {
+        font-size: 16px;
+        opacity: 0.9;
+      }
+      @media (max-width: 768px) {
+        .nav,
+        .user {
+          display: none;
+        }
+
+        .menu-toggle {
+          display: block;
+        }
+
+        .banner h1 {
+          font-size: 24px;
+        }
+
+        .banner p {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <div class="logo"><span>RK</span><strong>Edu</strong></div>
+
+        <nav class="nav">
+          <a href="#">Trang chủ</a>
+          <a href="#">Khóa học</a>
+          <a href="#" class="active">Khóa học của tôi</a>
+          <a href="#">Liên hệ</a>
+        </nav>
+
+        <div class="user">
+          <img src="https://i.pravatar.cc/40" alt="" />
+          <span>Nguyễn Văn A</span>
+        </div>
+
+        <div class="menu-toggle">☰</div>
+      </div>
+    </header>
+
+    <section class="banner">
+      <h1>Khóa Học Của Tôi</h1>
+      <p>Tiếp tục hành trình học tập và phát triển kỹ năng của bạn</p>
+    </section>
+  </body>
+</html>
